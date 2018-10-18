@@ -21,7 +21,7 @@ Welcome to the episode wiki!
 
 その下にある選択ボタンについては,新しいファイルを追加するときや大幅な変更を加える際は[Create a new branch for this commit and start a pull request]を,数行程度の軽微な変更の際は[Commit directly to the master branch]を選択してください.前者を選択した場合,変更が反映されるのに正責任者の承認が必要となります.   
 
- **6. 原稿を修正する ** 
+ **6. 原稿を修正する**  
 レポジトリに追加した原稿を修正したい場合はGitHub上で修正する原稿にアクセスし,右上の鉛筆マーク[Edit this file]をクリックし変更を行ってください. 変更を反映する際,できれば概要を下部の空欄に残しておいてください.  
 # GitHubよくわからない,TeXは書けない
 TeXファイルを作ったが上記の方法はまどろっこしいぞ,という方はその旨を執印に伝えtsuyoshi.shuin[at]gmail.comまで作成したTeXの原稿を送ってください.手書きやWordで作った原稿をepisodeに載せたいという方がいらっしゃいましたら,直接執印までご連絡ください.
