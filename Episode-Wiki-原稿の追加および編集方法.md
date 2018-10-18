@@ -16,7 +16,7 @@ Welcome to the episode wiki!
  **5.レポジトリに原稿を追加する**  
 <https://github.com/TsuyoshiShuin/episode/tree/master/manuscript>にアクセスして[Create a new file]というボタンをクリックしてください．すると，Web上に入力画面が表示されるので，自分の端末で書いたTeX原稿をコピペしてください．また，上部にある小さな空欄にファイル名（例 'Gonzaburo.tex' ）を入力するのを忘れないでください.   
 入力が終わったら画面下の方にいき,空欄(Commit new file)に変更の概要を記入してください.
-> 例: Create Gonzaburo.tex 
+> 例: Create Gonzaburo.tex  
 > Gonzaburo.texを追加しました
 
 その下にある選択ボタンについては,新しいファイルを追加するときや大幅な変更を加える際は[Create a new branch for this commit and start a pull request]を,数行程度の軽微な変更の際は[Commit directly to the master branch]を選択してください.前者を選択した場合,変更が反映されるのに正責任者の承認が必要となります.   
